@@ -1,0 +1,22 @@
+# Android / Gradle build outputs & IDE configuration
+*.iml
+.gradle/
+/build/
+/app/build/
+.idea/
+local.properties
+.DS_Store
+
+# Keystores & sensitive files
+*.jks
+*.keystore
+
+# Zip archives & unrelated scratch files
+*.rar
+*.zip
+/church_lighting_console/
+/esp32_cli/
+/Radiance-Lighting-System-v1.0/
+/DRIVERS/
+/scratch/
+test.png

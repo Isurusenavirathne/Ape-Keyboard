@@ -1,0 +1,16 @@
+PRIVACY POLICY FOR APE KEYBOARD (අපේ)
+
+Developer: Isuru Senavirathna (NahsDevs)
+Contact Email: isurusenavirathna62@yahoo.com
+LinkedIn: https://www.linkedin.com/in/isuru-senavirathna-920760181
+
+Ape Keyboard (com.secure.sinhalakeyboard) is 100% committed to user privacy.
+
+1. ZERO DATA COLLECTION:
+Ape Keyboard does not collect, log, store, or transmit any keystrokes, personal information, text input, or password credentials.
+
+2. ZERO NETWORK PERMISSIONS:
+Ape Keyboard does not request or use the android.permission.INTERNET permission. It is mathematically impossible for data to leave your device.
+
+3. LOCAL CLIPBOARD:
+Clipboard snippets are stored strictly inside the local private app sandbox memory on your device and are never shared.

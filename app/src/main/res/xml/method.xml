@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android">
+    <subtype
+        android:label="සිංහල (Wijesekara)"
+        android:imeSubtypeLocale="si_LK"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="සිංහල (Phonetic)"
+        android:imeSubtypeLocale="si_LK"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="English (US)"
+        android:imeSubtypeLocale="en_US"
+        android:imeSubtypeMode="keyboard" />
+</input-method>

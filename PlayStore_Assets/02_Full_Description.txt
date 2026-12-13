@@ -1,0 +1,11 @@
+Ape Keyboard (අපේ) is an ultra-fast, 100% offline Sinhala & English keyboard designed for maximum privacy, battery efficiency, and typing speed.
+
+Key Features:
+• 100% Offline & Private: 0 Internet permissions. Your keystrokes never leave your phone.
+• Smart Wijesekara Layout: Accurate Kombuwa reordering and multi-Kombuwa word support (නෙමෙයි).
+• Smart Phonetic Singlish: Natural typing (kohomada -> කොහොමද, nemei -> නෙමෙයි).
+• Unicode 15.1 Emojis: 1,800+ official emojis with EmojiCompat support.
+• Smart Local Clipboard: PIN your favorite text snippets offline with security.
+• Custom Themes & Photo Backgrounds: Set your own gallery photo as keyboard background!
+
+Developed with passion by Isuru Senavirathna (NahsDevs).

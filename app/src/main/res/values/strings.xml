@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ape Keyboard</string>
+    <string name="keyboard_label">Ape Keyboard (අපේ)</string>
+    <string name="enable_keyboard">1. Enable Ape Keyboard in Settings</string>
+    <string name="select_keyboard">2. Select Ape Keyboard as Default</string>
+    <string name="privacy_guarantee_title">100% Offline &amp; Privacy Guaranteed</string>
+    <string name="privacy_guarantee_desc">Ape Keyboard has ZERO internet permission. Your messages, keystrokes, and passwords NEVER leave your device.</string>
+</resources>

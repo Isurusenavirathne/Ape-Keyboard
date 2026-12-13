@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Exact dark slate palette -->
+    <color name="keyboard_bg">#252C34</color>
+    <color name="top_bar_bg">#20262E</color>
+    <color name="key_normal">#3A444E</color>
+    <color name="key_pressed">#525F6D</color>
+    <color name="key_special">#2E3741</color>
+    <color name="key_special_pressed">#434F5C</color>
+    <color name="key_action_return">#3A444E</color>
+    <color name="key_text">#FFFFFF</color>
+    <color name="key_subtext">#8A98A5</color>
+    <color name="pill_active_bg">#43505D</color>
+    <color name="pill_inactive_text">#8A98A5</color>
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_red">#E53935</color>
+    <color name="accent_yellow">#FBC02D</color>
+    <color name="accent_blue">#2196F3</color>
+</resources>

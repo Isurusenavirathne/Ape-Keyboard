@@ -1,0 +1,6 @@
+Initial release of Ape Keyboard (අපේ)
+- Smart Wijesekara with accurate Kombuwa reordering
+- Smart Phonetic (Singlish) with natural word transliteration
+- Unicode 15.1 Emoji System with EmojiCompat
+- Custom Photo Backgrounds & Light/Dark/AMOLED themes
+- 100% Offline with 0 internet permissions
